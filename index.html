@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Order delicious food online from our restaurant. Explore our menu, choose your favourite meals and enjoy convenient food ordering.">
+
+    <meta name="keywords" content="Online Food Ordering, Pizza, Burger, Restaurant, Food Delivery">
+
+    <meta name="author" content="Rubhavashni L R">
+
+    <title>FoodExpress | Online Food Ordering System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+
+            <div class="logo">
+                <h1>FoodExpress</h1>
+                <p>Fresh Food, Fast Delivery</p>
+            </div>
+
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#menu">Food Menu</a></li>
+                    <li><a href="#offers">Special Offers</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="cart">
+                <a href="#order">My Cart</a>
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+
+        <div class="container">
+
+            <div class="hero-content">
+
+                <h2>Delicious Food Delivered To Your Doorstep</h2>
+
+                <p>
+                    Discover a wide variety of delicious meals prepared
+                    with fresh ingredients. Choose your favourite food,
+                    place your order and enjoy every bite.
+                </p>
+
+                <a href="#menu" class="btn">Explore Menu</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="about">
+
+        <div class="container">
+
+            <h2>About FoodExpress</h2>
+
+            <p>
+                FoodExpress is an online food ordering platform designed
+                to make food ordering simple, convenient and enjoyable.
+                Customers can explore different food items, check prices,
+                select quantities and place orders easily.
+            </p>
+
+            <div class="features">
+
+                <div class="feature">
+                    <h3>Fresh Ingredients</h3>
+                    <p>Quality ingredients are selected for delicious meals.</p>
+                </div>
+
+                <div class="feature">
+                    <h3>Easy Ordering</h3>
+                    <p>A simple ordering process for a convenient experience.</p>
+                </div>
+
+                <div class="feature">
+                    <h3>Quick Service</h3>
+                    <p>Enjoy a convenient food ordering experience.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Food Categories -->
+    <section id="categories" class="categories">
+
+        <div class="container">
+
+            <h2>Food Categories</h2>
+
+            <div class="category-list">
+
+                <div class="category">
+                    <h3>Fast Food</h3>
+                    <p>Burgers, Pizza and Sandwiches</p>
+                </div>
+
+                <div class="category">
+                    <h3>Main Course</h3>
+                    <p>Rice, Noodles and Meals</p>
+                </div>
+
+                <div class="category">
+                    <h3>Beverages</h3>
+                    <p>Juices, Shakes and Cool Drinks</p>
+                </div>
+
+                <div class="category">
+                    <h3>Desserts</h3>
+                    <p>Cakes, Ice Cream and Sweets</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Food Menu Section -->
+    <section id="menu" class="menu">
+
+        <div class="container">
+
+            <h2>Our Food Menu</h2>
+
+            <p>Choose your favourite food from our delicious menu.</p>
+
+            <div class="food-container">
+
+                <div class="food-card">
+
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="Freshly prepared cheese pizza">
+                    </div>
+
+                    <div class="food-details">
+                        <h3>Cheese Pizza</h3>
+                        <p>Delicious pizza topped with cheese and fresh vegetables.</p>
+                        <h4>Rs.250</h4>
+
+                        <label for="pizza-quantity">Quantity:</label>
+                        <input type="number" id="pizza-quantity" min="1" value="1">
+
+                        <button type="button">Add to Cart</button>
+                    </div>
+
+                </div>
+
+
+                <div class="food-card">
+
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Fresh vegetable burger">
+                    </div>
+
+                    <div class="food-details">
+                        <h3>Veg Burger</h3>
+                        <p>Fresh burger with vegetables, cheese and special sauce.</p>
+                        <h4>Rs.120</h4>
+
+                        <label for="burger-quantity">Quantity:</label>
+                        <input type="number" id="burger-quantity" min="1" value="1">
+
+                        <button type="button">Add to Cart</button>
+                    </div>
+
+                </div>
+
+
+                <div class="food-card">
+
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=500" alt="Fresh sandwich">
+                    </div>
+
+                    <div class="food-details">
+                        <h3>Veg Sandwich</h3>
+                        <p>Freshly prepared sandwich with vegetables and cheese.</p>
+                        <h4>Rs.100</h4>
+
+                        <label for="sandwich-quantity">Quantity:</label>
+                        <input type="number" id="sandwich-quantity" min="1" value="1">
+
+                        <button type="button">Add to Cart</button>
+                    </div>
+
+                </div>
+
+
+                <div class="food-card">
+
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=500" alt="Vegetable fried rice">
+                    </div>
+
+                    <div class="food-details">
+                        <h3>Veg Fried Rice</h3>
+                        <p>Delicious fried rice cooked with fresh vegetables.</p>
+                        <h4>Rs.180</h4>
+
+                        <label for="rice-quantity">Quantity:</label>
+                        <input type="number" id="rice-quantity" min="1" value="1">
+
+                        <button type="button">Add to Cart</button>
+                    </div>
+
+                </div>
+
+
+                <div class="food-card">
+
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=500" alt="Italian pasta">
+                    </div>
+
+                    <div class="food-details">
+                        <h3>Italian Pasta</h3>
+                        <p>Creamy pasta prepared with herbs and special sauce.</p>
+                        <h4>Rs.200</h4>
+
+                        <label for="pasta-quantity">Quantity:</label>
+                        <input type="number" id="pasta-quantity" min="1" value="1">
+
+                        <button type="button">Add to Cart</button>
+                    </div>
+
+                </div>
+
+
+                <div class="food-card">
+
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500" alt="Fresh beverage">
+                    </div>
+
+                    <div class="food-details">
+                        <h3>Fresh Juice</h3>
+                        <p>Refreshing fruit juice made with fresh ingredients.</p>
+                        <h4>Rs.60</h4>
+
+                        <label for="juice-quantity">Quantity:</label>
+                        <input type="number" id="juice-quantity" min="1" value="1">
+
+                        <button type="button">Add to Cart</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Special Offers Section -->
+    <section id="offers" class="offers">
+
+        <div class="container">
+
+            <h2>Special Offers</h2>
+
+            <div class="offer-card">
+
+                <h3>10% Discount</h3>
+
+                <p>
+                    Get a 10% discount on food orders of Rs.500
+                    or above.
+                </p>
+
+                <p>Enjoy your favourite food at a better price!</p>
+
+                <a href="#menu" class="btn">Order Now</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Shopping Cart Section -->
+    <section id="order" class="order">
+
+        <div class="container">
+
+            <h2>Your Shopping Cart</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Food Item</th>
+                        <th>Quantity</th>
+                        <th>Price</th>
+                        <th>Amount</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td colspan="4">Your cart is currently empty.</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+            <div class="bill">
+
+                <p>Subtotal: Rs.0</p>
+                <p>Discount: Rs.0</p>
+                <h3>Grand Total: Rs.0</h3>
+
+                <button type="button">Proceed to Checkout</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Customer Details Section -->
+    <section id="customer" class="customer">
+
+        <div class="container">
+
+            <h2>Customer Information</h2>
+
+            <form action="#" method="post">
+
+                <div class="form-group">
+
+                    <label for="customer-name">Full Name:</label>
+                    <input type="text" id="customer-name"
+                           name="customerName"
+                           placeholder="Enter your full name"
+                           required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email"
+                           name="email"
+                           placeholder="Enter your email address"
+                           required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="phone">Mobile Number:</label>
+                    <input type="tel" id="phone"
+                           name="phone"
+                           placeholder="Enter your mobile number"
+                           pattern="[0-9]{10}"
+                           required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="address">Delivery Address:</label>
+                    <textarea id="address"
+                              name="address"
+                              rows="4"
+                              placeholder="Enter your complete delivery address"
+                              required></textarea>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="payment">Payment Method:</label>
+
+                    <select id="payment" name="payment" required>
+
+                        <option value="">Select Payment Method</option>
+                        <option value="cod">Cash on Delivery</option>
+                        <option value="upi">UPI</option>
+                        <option value="card">Debit / Credit Card</option>
+
+                    </select>
+
+                </div>
+
+
+                <button type="submit">Submit Order</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+
+        <div class="container">
+
+            <h2>Contact Us</h2>
+
+            <p>Email: support@foodexpress.com</p>
+            <p>Phone: +91 9876543210</p>
+            <p>Service: Online Food Ordering</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer Section -->
+    <footer>
+
+        <div class="container">
+
+            <h3>FoodExpress</h3>
+
+            <p>Fresh Food, Fast Delivery.</p>
+
+            <p>
+                &copy; 2026 FoodExpress.
+                All Rights Reserved.
+            </p>
+
+            <p>Developed by Rubhavashni L R</p>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
